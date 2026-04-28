@@ -6,3 +6,4 @@ ml/model.pkl
 ml/feature_importance.json 
 ml/model_results.json 
 data/predictions.csv
+data/aqi_data.csv
